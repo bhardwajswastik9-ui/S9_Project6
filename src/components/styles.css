@@ -1,0 +1,58 @@
+*{
+    background: linear-gradient(135deg, #1a2332 0%, #0d1b2a 100%);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+    background: linear-gradient(135deg, #ff006e 0%, #ff0080 100%);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(255, 0, 110, 0.3);
+}
+Link{
+    width: 80px;
+    background-color: rgba(0, 212, 255, 0.15);
+    color: #00d4ff;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+Link:hover {
+    background-color: rgba(0, 212, 255, 0.3);
+    color: #00ffff;
+}
+
+p{
+    background-color: rgba(0, 212, 255, 0.1);
+    color: #00ffff;
+    font-size: 30px;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #00d4ff;
+}
+
+.glass-btn {
+  padding: 14px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.glass-btn:hover {
+  /* transform: scale(1.002); */
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.6);
+}
+
+/* Active click effect */
+.glass-btn:active {
+  transform: scale(1.05);
+}

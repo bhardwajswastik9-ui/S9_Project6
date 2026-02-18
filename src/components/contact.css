@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f7ff 0%, #e8f4f8 100%);
+    color: #0f4c75;
+}
+.message-card h2 {
+  margin-bottom: 5px;
+  
+}
+.message-card input,
+.message-card textarea {
+  width: 100%;
+  padding: 12px 15px;     
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 2px solid #00d4ff;
+  font-size: 1rem;
+  box-sizing: border-box;
+  display: block;
+  background-color: rgba(0, 212, 255, 0.05);
+  color: #00ffff;
+}
+
+.message-card input::placeholder,
+.message-card textarea::placeholder {
+  color: rgba(0, 212, 255, 0.5);
+}
+
+.message-card textarea {
+    min-width: 200px;
+  min-height: 10px;
+  resize: vertical; 
+}
+
+
+.message-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff006e, #ff0080);
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.message-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(255, 0, 110, 0.4);
+}
+  
+.head {
+    background: linear-gradient(135deg, #ff006e 0%, #ff0080 100%);
+    color: #ffffff;
+    padding: 20px 10px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(255, 0, 110, 0.3);
+    border-radius: 12px;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 10px;
+    
+}
+
+.nav a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    padding-bottom: 3px;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.nav a:hover {
+    border-bottom-color: #00d4ff;
+    color: #00d4ff;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.head h1 {
+    font-size: 1.8rem;
+    margin-left: 300px;
+    margin-right: auto;
+    font-weight: 500;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+.contact-card {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 35px;
+    background-color: #1a2332;
+    padding: 40px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 8px 32px rgba(23, 37, 39, 0.15);
+    border: 2px solid rgba(3, 139, 166, 0.2);
+}
+
+
+.photo-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.photo-section img {
+    width: 170px;
+    height: 170px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 3px solid #00d4ff;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4), inset 0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-radius: 10px;
+}
+
+.info-section p {
+    font-size: 1rem;
+    display: flex;
+    color: #00ffff;
+}
+
+.info-section span {
+    width: 140px;
+    font-weight: 600;
+    color: #ff006e;
+}
